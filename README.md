@@ -73,9 +73,9 @@ A dashboard for exploring route demand and price trends, with origin and destina
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,java,c,cpp,django,flask,react,html,css,postgres,mysql,sqlite,mongodb,docker,githubactions,aws,git,linux,postman&perline=10&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,java,c,cpp,django,flask,react,html,css,postgres,mysql,sqlite,mongodb,docker,githubactions,aws,git,linux,postman&perline=10&theme=light" />
-  <img src="https://skillicons.dev/icons?i=python,js,java,c,cpp,django,flask,react,html,css,postgres,mysql,sqlite,mongodb,docker,githubactions,aws,git,linux,postman&perline=10" alt="Tech stack: Python, JavaScript, Java, C, C++, Django, Flask, React, HTML, CSS, PostgreSQL, MySQL, SQLite, MongoDB, Docker, GitHub Actions, AWS, Git, Linux, Postman" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cjava%2Cc%2Ccpp%2Cdjango%2Cflask%2Creact%2Chtml%2Ccss%2Cpostgres%2Cmysql%2Csqlite%2Cmongodb%2Cdocker%2Cgithubactions%2Caws%2Cgit%2Clinux%2Cpostman&perline=10&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cjava%2Cc%2Ccpp%2Cdjango%2Cflask%2Creact%2Chtml%2Ccss%2Cpostgres%2Cmysql%2Csqlite%2Cmongodb%2Cdocker%2Cgithubactions%2Caws%2Cgit%2Clinux%2Cpostman&perline=10&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cjava%2Cc%2Ccpp%2Cdjango%2Cflask%2Creact%2Chtml%2Ccss%2Cpostgres%2Cmysql%2Csqlite%2Cmongodb%2Cdocker%2Cgithubactions%2Caws%2Cgit%2Clinux%2Cpostman&perline=10" alt="Tech stack: Python, JavaScript, Java, C, C++, Django, Flask, React, HTML, CSS, PostgreSQL, MySQL, SQLite, MongoDB, Docker, GitHub Actions, AWS, Git, Linux, Postman" />
 </picture>
 
 <br />
