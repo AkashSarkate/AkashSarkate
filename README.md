@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Akash%20Sarkate&fontSize=52&fontAlignY=40&fontColor=ffffff&desc=Software%20Developer&descSize=20&descAlignY=64" alt="Akash Sarkate, Software Developer" width="100%" />
+<img src="./assets/banner.png" alt="Akash Sarkate, Software Developer — Pune, India" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Python+%7C+Django+%7C+React;REST+APIs+and+database+design;Building+full-stack+web+apps" />
@@ -30,7 +30,8 @@ akash = {
     "location": "Pune, India",
     "education": "MCA, SPPU (2024 – 2026)",
     "experience": "6-month developer internship, TMS Foundation",
-    "stack": ["Python", "Django", "React", "PostgreSQL", "Gitlab"],
+    "stack": ["Python", "Django", "React", "PostgreSQL"],
+    "open_to": "Software Developer roles",
 }
 ```
 
