@@ -31,8 +31,10 @@ akash = {
     "education": "MCA, SPPU (2024 – 2026)",
     "experience": "6-month developer internship, TMS Foundation",
     "stack": ["Python", "Django", "React","PostgreSQL","GitLab" ]
-    }
----
+}
+```
+
+
 ## 🚀 Featured Projects
 
 ### 🛰️ Smart Monitoring & Inspection System
