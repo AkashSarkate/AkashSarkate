@@ -92,6 +92,8 @@ A dashboard for exploring route demand and price trends, with origin and destina
 <sub>Jan 2026 – Jul 2026</sub>
 
 Built a React, Django and PostgreSQL application, including REST APIs, reusable components and a validated membership form.
+Used Git and Gitlab for source code management, repository maintenance, code commits and pushing updates.
+Worked with frontend and backend integration, debugging and application testing.
 
 ---
 
