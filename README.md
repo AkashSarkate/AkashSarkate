@@ -30,10 +30,12 @@ akash = {
     "location": "Pune, India",
     "education": "MCA, SPPU (2024 – 2026)",
     "experience": "6-month developer internship, TMS Foundation",
-    "stack": ["Python", "Django", "React","PostgreSQL","GitLab" ]
+    "stack": ["Python", "Django", "React", "PostgreSQL"],
+    "open_to": "Software Developer roles",
 }
 ```
 
+---
 
 ## 🚀 Featured Projects
 
@@ -58,6 +60,14 @@ A job portal connecting employers and workers in MIDC regions.
 Picks the lowest-cost shipping box that fits an order.
 - Checks **item rotations**, weight limits and a buffer for fragile items
 - Multi-item **shelf-packing heuristic** and a **REST API**
+
+### 🧠 [Hybrid AI Product Recommender](https://github.com/AkashSarkate/ai-product-recommender)
+`Python` · `scikit-learn` · `Flask` · `React`
+
+A full-stack product recommendation engine combining content-based and collaborative filtering.
+- **TF-IDF + cosine similarity** blended with co-purchase scoring via a live **hybrid weight (`α`) slider**
+- Automatic **cold-start fallback** and explainable per-item similarity scores
+- Leave-one-out offline evaluation (**Hit Rate@K**, **Precision@K**, **Catalog Coverage**) with no data leakage
 
 ### ✈️ [Airline Booking Market Demand Dashboard](https://github.com/AkashSarkate/Airline-Booking-Market-Demand-Data)
 `Python`
@@ -90,8 +100,6 @@ A dashboard for exploring route demand and price trends, with origin and destina
 <sub>Jan 2026 – Jul 2026</sub>
 
 Built a React, Django and PostgreSQL application, including REST APIs, reusable components and a validated membership form.
-Used Git and Gitlab for source code management, repository maintenance, code commits and pushing updates.
-Worked with frontend and backend integration, debugging and application testing.
 
 ---
 
